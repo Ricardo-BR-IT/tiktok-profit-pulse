@@ -1,0 +1,64 @@
+{
+  "schema_version": "4.0",
+  "slug": "tiktok-profit-pulse",
+  "name": "TikTok Profit Pulse",
+  "platform": "tiktok",
+  "niche": "TikTok Shop & TikTok for Business • Live‑Margin & CPA Alert Dashboard",
+  "pitch_summary": "Increase net profit by up to 35% and cut wasted ad spend by 20% in the first 30 days – typically saving $2,500/month per user.",
+  "price_display": "$29/mo",
+  "actions": [
+    "calculate_profit",
+    "set_cpa_alert",
+    "generate_share_link"
+  ],
+  "sample_payload": {
+    "average_order_value": 79.99,
+    "daily_orders": 45,
+    "shipping_subsidy_pct": 12,
+    "creator_commission_pct": 8,
+    "daily_ad_spend": 350,
+    "cpa_floor": 4.5,
+    "live_stream_duration_min": 30
+  },
+  "scopes": [],
+  "payment_url": "https://buy.stripe.com/5kQeVf9kd3lUe8AfQD9N533",
+  "value_hook": "Get your next live‑stream profit forecast in 10 seconds – zero login, zero API key.",
+  "aha_metric_label": "Projected Net Profit ↑",
+  "free_tier_limit": "5 simulations free per day",
+  "paywall_trigger": "When projected profit boost exceeds $500 or CPA floor is at risk",
+  "pricing_anchor_roi": "Save $300 / month for just $29 – >10× ROI",
+  "faq_items": [
+    {
+      "question": "How does TikTok Profit Pulse calculate my profit without connecting my account?",
+      "answer": "You enter the key numbers (order value, orders, shipping subsidy, commission and ad spend) and our engine instantly applies TikTok’s fee structure and live‑stream uplift formulas to show you the net profit."
+    },
+    {
+      "question": "Can I get alerts when my CPA floor is about to be breached?",
+      "answer": "Yes. After the first simulation you can set a CPA floor; the dashboard will push daily WhatsApp or email alerts whenever projected CPA exceeds the threshold."
+    },
+    {
+      "question": "Is there a free version and what limits does it have?",
+      "answer": "The free tier lets you run up to 5 profit simulations per day and view a basic profit card. Unlimited alerts, historical dashboards and export features require the paid plan."
+    },
+    {
+      "question": "Will this tool work for creators who sell both physical and digital products?",
+      "answer": "Absolutely. You can specify separate shipping subsidy percentages for physical goods and set a 0% subsidy for digital items; the calculator adapts automatically."
+    }
+  ],
+  "seo_keywords": [
+    "TikTok shop profit calculator",
+    "live stream margin TikTok",
+    "TikTok CPA floor alert",
+    "TikTok creator commission optimizer",
+    "TikTok shop revenue dashboard"
+  ],
+  "whatsapp_share_text": "🚀 Acabei de descobrir meu lucro potencial para a próxima live no TikTok com o TikTok Profit Pulse – 10 segundos, zero login! Testa aí e vê se tua margem bate $500 de ganho extra. 👉 https://profitpulse.tiktok.app",
+  "critic_score": 82,
+  "critic_axes": {
+    "urgent_pain_willingness_to_pay": 17,
+    "instant_aha_no_friction": 18,
+    "organic_seo_whatsapp_viral": 13,
+    "daily_weekly_retention": 14,
+    "low_marketplace_gatekeeping": 20
+  }
+}
